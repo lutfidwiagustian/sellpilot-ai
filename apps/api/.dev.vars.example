@@ -1,0 +1,10 @@
+# Copy to .dev.vars for local wrangler dev (NEVER commit .dev.vars)
+GEMINI_API_KEY=mock-dev-key
+JWT_SECRET=replace-with-32-byte-random-secret-in-prod
+DEVICE_HASH_SALT=replace-with-random-device-salt-in-prod
+MIDTRANS_SERVER_KEY=SB-Mid-server-replace-me
+MIDTRANS_CLIENT_KEY=SB-Mid-client-replace-me
+DODO_API_KEY=dodo_test_replace_me
+DODO_WEBHOOK_SECRET=whsec_dodo_replace_me
+DODO_PRODUCT_PRO_USD=pdt_pro_usd_replace_me
+DODO_PRODUCT_SHOP_USD=pdt_shop_usd_replace_me

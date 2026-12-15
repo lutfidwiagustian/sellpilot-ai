@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-packages/
+build/
+*.zip
+*.tsbuildinfo
+
+# Cloudflare Wrangler & Secrets (NEVER commit secrets)
+.wrangler/
+.dev.vars
+.env
+.env.*
+!.env.example
+!.dev.vars.example
+
+# Logs & OS files
+npm-debug.log*
+.DS_Store
+Thumbs.db

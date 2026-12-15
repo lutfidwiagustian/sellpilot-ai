@@ -1,0 +1,24 @@
+{
+  "name": "@sellpilot/api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node ./scripts/wrangler.mjs dev --local",
+    "build": "node ./scripts/wrangler.mjs deploy --dry-run --outdir=dist",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "db:migrate:local": "node ./scripts/wrangler.mjs d1 migrations apply sellpilot-db --local"
+  },
+  "dependencies": {
+    "@sellpilot/shared": "*",
+    "hono": "^4.7.4",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250214.0",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.7",
+    "wrangler": "^3.114.1"
+  }
+}

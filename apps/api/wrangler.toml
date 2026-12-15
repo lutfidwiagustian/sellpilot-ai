@@ -1,0 +1,15 @@
+name = "sellpilot-api"
+main = "src/index.ts"
+compatibility_date = "2025-02-14"
+
+[vars]
+ENVIRONMENT = "development"
+APP_WEB_URL = "http://localhost:5173"
+MIDTRANS_IS_PRODUCTION = "false"
+DODO_API_BASE_URL = "https://test.dodopayments.com"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sellpilot-db"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"

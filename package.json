@@ -1,0 +1,26 @@
+{
+  "name": "sellpilot-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SellPilot AI — AI Listing SEO & Review Reply Copilot Monorepo (v1.0)",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build:shared": "npm run build --workspace=@sellpilot/shared",
+    "build": "npm run build --workspace=@sellpilot/shared && npm run build --workspace=@sellpilot/api && npm run build --workspace=@sellpilot/extension && npm run build --workspace=@sellpilot/web",
+    "package:stores": "npm run package:stores --workspace=@sellpilot/extension",
+    "audit:store": "node scripts/audit-store.mjs",
+    "typecheck": "npm run build --workspace=@sellpilot/shared && npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "clean": "node -e \"const fs=require('fs');['packages/shared/dist','apps/extension/dist','apps/web/dist','apps/api/.wrangler'].forEach(p=>fs.rmSync(p,{recursive:true,force:true}))\""
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.7"
+  }
+}
